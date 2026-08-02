@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Mobile Suite" parallel="tests" thread-count="1">
+    <listeners>
+        <listener class-name="com.company.mobile.listeners.TestListener"/>
+    </listeners>
+    <test name="Mobile Smoke">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.company.mobile.tests.smoke.SessionCreationTest"/>
+        </classes>
+    </test>
+</suite>
